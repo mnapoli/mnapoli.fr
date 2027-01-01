@@ -11,20 +11,20 @@
     "package": "osls package"
   },
   "devDependencies": {
-    "@laravel/multiplex": "^0.4.5",
+    "@laravel/multiplex": "^0.4.6",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "fontaine": "^1.1.0",
-    "laravel-vite-plugin": "^3.2.1",
-    "osls": "^4.10.0",
+    "fontaine": "^1.1.1",
+    "laravel-vite-plugin": "^3.2.2",
+    "osls": "^4.11.0",
     "serverless-lift": "^1.38.0",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.4.0"
+    "vite": "^8.4.6"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
     "easymde": "^2.21.0",
-    "vue": "^3.5.46"
+    "vue": "^3.5.48"
   },
   "overrides": {
     "postcss-selector-parser": "^6.1.5"
